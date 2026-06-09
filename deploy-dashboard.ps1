@@ -6,7 +6,6 @@ param(
 $ErrorActionPreference = "Stop"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 
-# Configuration
 $AwsAccountId = (aws sts get-caller-identity --query Account --output text).Trim()
 $AwsRegion = "eu-west-1"
 
@@ -24,7 +23,6 @@ $FrontendContext = Resolve-Path (Join-Path $ScriptDir "..\front\secured-wordrpre
 
 $ViteBackendUrl = "https://api.protectedwp.cloud/api/v1"
 
-# Resolve image tag
 if (-not $Tag) {
     $GitDir = Join-Path $ScriptDir "..\backend"
     if (Test-Path (Join-Path $GitDir ".git")) {

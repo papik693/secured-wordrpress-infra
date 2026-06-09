@@ -43,7 +43,7 @@ module "wordpress_ecs_rds" {
   single_nat_gateway = true
 
   # ALB Configuration
-  alb_certificate_arn        = "arn:aws:acm:eu-west-1:149327014998:certificate/6e288d3b-e3be-406a-b18a-fa5f4fb1c7a1"
+  alb_certificate_arn        = "arn:aws:acm:eu-west-1:699465036191:certificate/087c1a7d-0cad-407d-a0b6-ddf45b5b0698"
   health_check_path          = "/"
   enable_deletion_protection = false
 
@@ -103,7 +103,7 @@ module "wordpress_ecs_rds" {
   enable_vpc_flow_logs       = true
   vpc_flow_logs_traffic_type = "ALL"
 
-  hosted_zone_id   = "Z08813351AC7WOT5KHI8S"
+  hosted_zone_id   = "Z0908714123SRZPR8OFR1"
   wordpress_domain = "protectedwp.cloud"
 
   # Tags
